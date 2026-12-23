@@ -7,3 +7,5 @@
 # Allow 'process' files in any directory and subdirectory
 !**/process
 
+## Allow reports (pdf files ending with report.pdf)
+!**/*report.pdf
